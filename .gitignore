@@ -1,0 +1,26 @@
+# Virtual environments
+.venv/
+env/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# System files
+.DS_Store
+
+# Model or large data files
+*.h5
+*.keras
+*.pkl
+*.npy
+*.zip
+*.tar.gz
+
+# TensorFlow / temporary logs
+checkpoint/
+logs/
+tmp/
